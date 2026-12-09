@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms simulation_theory_reentrancy_blocked
+#print axioms simulation_theory_underpaid_rejected
+#print axioms simulation_theory_zero_owner_rejected
+#print axioms simulation_theory_mint_preserves_cap
+#print axioms simulation_theory_mint_conserves_supply_diff
+end LeanVerify
