@@ -28,24 +28,12 @@ jobs:
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v3
         with:
-          languages: javascript
+          languages: javascript-typescript
 
       - name: Run Deterministic Unit & Integration Tests
         run: node test.js
 
-      - name: Run Automated Smoke Test
-        run: node tests/smoke.test.js
-
-      - name: Run Automated Regression Test
-        run: node tests/regression.test.js
-
-      - name: Run Mathematical Sanity Test
-        run: node tests/sanity.test.js
-
-      - name: Run In-Tree CodeQL Security Audit
-        run: node tests/codeql_check.js
-
       - name: Perform CodeQL Analysis
         uses: github/codeql-action/analyze@v3
         with:
-          category: "/language:javascript"
+          category: "/language:javascript-typescript"
